@@ -1,0 +1,29 @@
+/* Work: YouTube + TikTok sections */
+#work{border-bottom:1px solid var(--line)}
+.work-sec + .work-sec{margin-top:clamp(64px,8vw,110px)}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-bottom:18px;margin-bottom:clamp(28px,3.5vw,44px);border-bottom:1px solid var(--line)}
+.sec-head h2{font-size:clamp(20px,2.4vw,32px);font-weight:500;letter-spacing:.25em;text-transform:uppercase;line-height:1}
+.sec-head span{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.work-sec .grid{border-bottom:0}
+.grid.tt{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(14px,2vw,28px)}
+.grid.tt .media{aspect-ratio:9/16}
+.grid.tt .ph{font-size:clamp(22px,2.6vw,36px)}
+.grid.tt .card h3{font-size:clamp(16px,1.5vw,20px);margin-top:16px}
+.grid.tt .meta{font-size:15px}
+.lb .frame.tall{width:auto;height:min(86vh,760px);aspect-ratio:9/16}
+@media (max-width:760px){.grid.tt{grid-template-columns:repeat(2,minmax(0,1fr))}.sec-head h2{letter-spacing:.2em}}
+.media iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#111}
+.tt-card .meta{margin-top:14px;font-size:14px;color:var(--muted);letter-spacing:.04em}
+.card h3[dir=auto]{text-align:start;text-transform:none;font-family:"Work Sans",Tahoma,sans-serif}
+.is-hidden{display:none!important}
+.more-btn{display:block;margin:clamp(36px,4vw,56px) auto 0;padding:16px 44px;background:none;border:1px solid var(--fg);color:var(--fg);font:500 14px/1 "Work Sans",sans-serif;letter-spacing:.25em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s}
+.more-btn:hover{background:var(--fg);color:#000}
+.grid.tt.rail{display:flex;gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:18px;scrollbar-width:thin;scrollbar-color:#444 transparent}
+.grid.tt.rail>.card{flex:0 0 calc((100% - 3*clamp(14px,2vw,24px))/4);scroll-snap-align:start;min-width:0}
+.grid.tt.rail::-webkit-scrollbar{height:4px}.grid.tt.rail::-webkit-scrollbar-thumb{background:#444}
+.sec-head .arrows{display:flex;gap:10px;margin-left:20px}
+.sec-head{justify-content:flex-start;align-items:center}
+.sec-head span{margin-left:auto}
+.arrows button{width:46px;height:46px;border:1px solid var(--line);background:none;color:var(--fg);font-size:18px;cursor:pointer;transition:border-color .2s,background .2s}
+.arrows button:hover{border-color:var(--fg);background:#111}
+@media (max-width:760px){.grid.tt.rail>.card{flex-basis:72%}.arrows button{width:40px;height:40px}}
