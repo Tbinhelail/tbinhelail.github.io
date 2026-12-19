@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tariq Bin Helail · Media Presenter, Event Host &amp; Marketer</title>
+<meta name="description" content="Tariq Bin Helail — media presenter, event and ceremony host, and marketer. Showreel, bio and booking.">
+<!-- Link preview (WhatsApp / LinkedIn / X) -->
+<meta property="og:title" content="Tariq Bin Helail">
+<meta property="og:description" content="Media Presenter · Event Host · Marketer">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="hero.css">
+</head>
+<body>
+
+<nav><div class="wrap"><div class="row">
+  <a href="#work" class="active">WORK</a>
+  <a href="#bio">BIO</a>
+  <a href="#contact">CONTACT</a>
+</div></div></nav>
+
+<!-- ============ EDIT: name, roles & hero photo ============ -->
+<header id="top" class="hero">
+  <img src="PHOTO-2026-12-19-23-17-14.jpeg" alt="Tariq Bin Helail hosting a panel on stage">
+  <div class="hero-text">
+    <div class="roles"><span>Media Presenter</span><span>Event Host</span><span>Marketer</span></div>
+    <h1 id="name">Tariq Bin Helail</h1>
+  </div>
+</header>
+
+<div class="wrap after-hero">
+
+  <!-- Work cards are generated from videos.json -->
+  <main id="work" class="grid"></main>
+
+  <!-- ============ EDIT: bio ============ -->
+  <section id="bio" class="block">
+    <div class="kicker reveal">Bio</div>
+    <div class="bio">
+      <div class="portrait reveal">
+        <img src="WhatsApp%20Image%201448-07-10%20at%2023.20.34.jpeg" alt="Portrait of Tariq Bin Helail">
+      </div>
+      <div class="reveal">
+        <div style="display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:28px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">
+          <span>Media Presenter</span><span>Event &amp; Ceremony Host</span><span>Digital Marketer</span>
+        </div>
+        <p>I'm a media presenter and marketer with over five years in front of the camera and behind the campaign.</p>
+        <p>I host official events and ceremonies, present podcasts and on-camera content, and work across digital marketing and marketing communications. That mix means I know how to hold a room and how to build the story behind it, bringing clear communication, creative storytelling and strategic thinking to every stage, screen and platform.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDIT: contact ============ -->
+  <section id="contact" class="block">
+    <div class="kicker reveal">Let's Talk</div>
+    <p class="reveal" style="margin-top:28px;font-size:clamp(18px,1.7vw,23px);font-weight:300;line-height:1.6;max-width:760px">Available to host events, ceremonies, podcasts and brand content, and for marketing collaborations.</p>
+    <div class="contact">
+      <div class="reveal">
+        <div class="label">Email</div>
+        <a href="mailto:t.binhelail@gmail.com">t.binhelail@gmail.com</a>
+        <div class="label" style="margin-top:32px">Phone</div>
+        <a href="tel:+966598889454">+966 59 888 9454</a>
+      </div>
+      <!-- Add your social links, then remove the comment markers around this block
+      <div class="reveal">
+        <div class="label">Follow</div>
+        <div class="socials">
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener">YouTube</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">X</a>
+        </div>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <footer>
+    <span>© <span id="yr"></span> Tariq Bin Helail. All rights reserved.</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</div>
+
+<div class="cursor" id="cursor">PLAY</div>
+<div class="lb" id="lb"><button class="close" id="lbClose">CLOSE ✕</button><div class="frame" id="lbFrame"></div></div>
+
+<script src="app.js"></script>
+<script>
+{const n=document.querySelector('nav'),h=document.getElementById('top');
+const f=()=>n.classList.toggle('solid',scrollY>h.offsetHeight-90);
+addEventListener('scroll',f,{passive:true});f();}
+</script>
+</body>
+</html>
